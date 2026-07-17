@@ -1,0 +1,8 @@
+export { Hero } from './Hero'
+export { Manifesto } from './Manifesto'
+export { HowItWorks } from './HowItWorks'
+export { Capabilities } from './Capabilities'
+export { Showcase } from './Showcase'
+export { Stats } from './Stats'
+export { FAQ } from './FAQ'
+export { Footer } from './Footer'
